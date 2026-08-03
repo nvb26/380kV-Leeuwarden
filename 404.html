@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#16263d">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/afbeeldingen/favicon-32.png?v=2">
+<link rel="apple-touch-icon" href="/afbeeldingen/apple-touch-icon.png?v=2">
+<title>Pagina niet gevonden | 380 kV Leeuwarden</title>
+<link rel="stylesheet" href="/styles.css?v=12">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/index.html"><span class="mark">380kV</span> Leeuwarden</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu openen of sluiten" aria-controls="nl" aria-expanded="false" onclick="toggleMenu()">&#9776;</button>
+    <nav class="nav-links" id="nl">
+      <a href="/index.html">Home</a>
+      <a href="/over-ons.html">Wie wij zijn</a>
+      <a href="/ons-doel.html">Ons doel</a>
+      <a href="/nieuws.html">Nieuws</a>
+      <a href="/documenten.html">Documenten</a>
+      <a href="/agenda.html">Agenda</a>
+      <a href="/ideeen.html">Ideeën</a>
+      <a class="cta" href="/zienswijze.html">Zienswijzen</a>
+    </nav>
+  </div>
+</header>
+
+<section class="subhero">
+  <div class="wrap">
+    <p class="eyebrow">Foutmelding 404</p>
+    <h1>Deze pagina bestaat niet (meer)</h1>
+    <p class="lead">Misschien is de link verouderd of klopt het adres niet. Ga terug naar de homepagina of kies hieronder een pagina.</p>
+    <div style="margin-top:24px;display:flex;gap:14px;flex-wrap:wrap">
+      <a class="btn" href="/index.html">Naar de homepagina</a>
+      <a class="btn ghost" href="/nieuws.html" style="color:#fff;border-color:rgba(255,255,255,.55)">Bekijk het nieuws</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">Snel naar</p>
+    <h2 class="sec-title">Belangrijkste pagina's</h2>
+    <div class="grid g3" style="margin-top:30px">
+      <a class="card" href="/index.html" style="text-decoration:none;color:inherit"><h3>Home</h3><p>Wat er speelt rond de 380 kV-verbinding langs Leeuwarden en wat er nu gebeurt.</p></a>
+      <a class="card" href="/ons-doel.html" style="text-decoration:none;color:inherit"><h3>Ons doel</h3><p>De alternatieven die we onderzocht willen zien, waaronder ondergrondse aanleg.</p></a>
+      <a class="card" href="/agenda.html" style="text-decoration:none;color:inherit"><h3>Agenda</h3><p>Bijeenkomsten en belangrijke data, waaronder de zienswijze-deadline.</p></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="disc">380kV Leeuwarden — een onafhankelijk bewonersinitiatief van bewoners van Zuiderburen en Hempens-Teerns. Vragen? Mail <a href="mailto:info@380kv-leeuwarden.nl">info@380kv-leeuwarden.nl</a>. Lees onze <a href="/privacy.html">privacyverklaring</a> en <a href="/beeldgebruik.html">verantwoording beeldgebruik</a>.</p>
+    <div class="foot-bottom">
+      <span>&copy; 2026 380kV Leeuwarden</span>
+      <span>Onze omgeving verandert. Praat en denk mee.</span>
+    </div>
+  </div>
+</footer>
+<script>
+function toggleMenu(){
+  var nl=document.getElementById('nl'), btn=document.getElementById('menuBtn');
+  var open=nl.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+document.querySelectorAll('#nl a').forEach(function(a){a.addEventListener('click',function(){
+  document.getElementById('nl').classList.remove('open');
+  document.getElementById('menuBtn').setAttribute('aria-expanded','false');
+});});
+</script>
+</body>
+</html>
