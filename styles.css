@@ -111,7 +111,7 @@ section.soft{background:var(--bg-soft)}
 .docs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .doc{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:inherit;transition:border-color .12s,transform .12s}
 .doc:hover{border-color:var(--accent);transform:translateY(-2px)}
-.doc .tag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent)}
+.doc .tag{font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent)}
 .doc h3{margin:2px 0 4px;font-size:1.02rem;line-height:1.25}
 .doc p{margin:0;color:var(--muted);font-size:.9rem}
 
@@ -154,7 +154,7 @@ footer p{font-size:.95rem}
 .figure{margin:30px 0 0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--bg-card)}
 .figure img{display:block;width:100%;height:auto}
 .figure figcaption{padding:10px 14px;font-size:.85rem;color:var(--muted);background:var(--bg-soft)}
-.bron{display:block;margin-top:5px;font-size:.74rem;opacity:.8}
+.bron{display:block;margin-top:5px;font-size:0.82rem;opacity:.92}
 .bron a{color:inherit}
 .hero-img figcaption .bron{color:#b7aee0}
 .figrow{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -216,13 +216,13 @@ footer p{font-size:.95rem}
 .agenda-empty{background:var(--bg-soft);border:1px dashed var(--line);border-radius:var(--radius);padding:22px;color:var(--muted);margin-top:18px}
 .event.is-past{opacity:.9}
 .event.is-past .when{background:linear-gradient(165deg,#6b7384,#525a6b)}
-.event .ago{display:inline-block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:#8b93a4;padding:2px 10px;border-radius:999px}
+.event .ago{display:inline-block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:#fff;background:#626a7b;padding:2px 10px;border-radius:999px}
 
 /* ideeën */
 .ideas{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
 .idea{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);transition:border-color .12s,transform .12s}
 .idea:hover{border-color:var(--accent);transform:translateY(-2px)}
-.idea .tag{display:block;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin:0 0 6px}
+.idea .tag{display:block;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);margin:0 0 6px}
 .idea h3{margin:2px 0 6px;font-size:1.12rem;line-height:1.25}
 .idea p{margin:0;color:var(--muted);font-size:.95rem}
 
@@ -256,7 +256,7 @@ footer p{font-size:.95rem}
   .event .when{display:inline-flex;flex-direction:column;width:78px}
   /* lange Nederlandse samenstellingen netjes afbreken i.p.v. laten overlopen */
   .hero h1,.subhero h1,.sec-title,.prose h3{-webkit-hyphens:auto;hyphens:auto}
-  .badge{font-size:.72rem;line-height:1.3}
+  .badge{font-size:.8rem;line-height:1.3}
   .zw{padding:24px 18px}
   .alt{grid-template-columns:36px 1fr;gap:13px}
   .alt .n{width:34px;height:34px}
@@ -270,7 +270,7 @@ footer p{font-size:.95rem}
 
 /* documentkaarten: gekleurde categorielabels */
 .doc .tag.officieel{color:var(--accent)} .doc .tag.onderzoek{color:var(--groen)}
-.doc .tag.media{color:var(--paars-l)} .doc .tag.beleid{color:var(--amber)}
+.doc .tag.media{color:var(--paars-l)} .doc .tag.beleid{color:#8a6420}
 .docgroup{margin-top:8px}
 .docgroup h2{font-size:1.4rem;margin:0 0 6px}
 .center-btn{text-align:center;margin-top:30px}
@@ -283,3 +283,63 @@ footer p{font-size:.95rem}
 .share-btn:hover{background:rgba(255,255,255,.2)}
 .share-btn.wa{background:#1f7a44;border-color:transparent}
 .share-btn.wa:hover{background:#1f7a44;filter:brightness(1.08)}
+
+/* planning / routekaart */
+.plan{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:16px}
+.plan li{display:grid;grid-template-columns:150px 1fr;gap:24px;background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.plan .yr{font-weight:900;color:var(--paars);font-size:1.06rem;line-height:1.35}
+.plan .yr .st{display:block;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-top:8px;color:var(--muted)}
+.plan li.done{background:var(--bg-soft);box-shadow:none}
+.plan li.done .yr{color:var(--muted)}
+.plan h3{margin:0 0 8px;font-size:1.12rem}
+.plan p{margin:0;color:var(--muted)}
+.plan .zegt{font-style:italic}
+.plan .zegt b{font-style:normal;color:var(--ink)}
+.plan .impact{margin-top:14px;background:#fdf6ea;border:1px solid #efdcb8;border-left:4px solid var(--amber);border-radius:0 10px 10px 0;padding:14px 16px;color:var(--ink);font-size:.96rem}
+.plan .impact b{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:#8a6420;margin-bottom:5px}
+@media(max-width:560px){
+  .plan li{grid-template-columns:1fr;gap:12px;padding:20px}
+  .plan .yr .st{display:inline-block;margin:0 0 0 10px}
+}
+
+/* uw huis en uw rechten */
+.rechten{display:grid;gap:22px}
+.recht{display:grid;grid-template-columns:64px 1fr;gap:24px;background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.recht .nr{width:52px;height:52px;border-radius:50%;background:var(--accent);color:#fff;font-weight:900;font-size:1.4rem;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.recht h2{margin:6px 0 10px;font-size:1.3rem}
+.recht .kort{margin:0 0 16px;font-size:1.08rem;color:var(--ink)}
+.recht ul{margin:0;padding-left:22px}
+.recht li{margin-bottom:10px;color:var(--muted);font-size:1.02rem}
+.recht li:last-child{margin-bottom:0}
+.recht .let-op{margin:18px 0 0;background:#fdf6ea;border:1px solid #efdcb8;border-left:4px solid var(--amber);border-radius:0 10px 10px 0;padding:14px 16px;color:var(--ink);font-size:.98rem}
+.recht .bron-link{margin:18px 0 0;font-weight:600}
+.lead-note.waarschuwing{background:#fff5f4;border-color:#f3cfcb;border-left-color:var(--rood)}
+
+/* zichtbare focus voor toetsenbord- en schermlezergebruik */
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.nav a:focus-visible,.nav button:focus-visible,footer a:focus-visible,.zw a:focus-visible,.share-btn:focus-visible{outline-color:#fff}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  html{scroll-behavior:auto}
+}
+@media(max-width:560px){
+  .recht{grid-template-columns:1fr;gap:14px;padding:22px}
+  .recht .nr{width:44px;height:44px;font-size:1.2rem}
+}
+/* verantwoording per foto */
+.verantwoording{display:grid;gap:14px;margin:0 0 18px}
+.vr{background:var(--bg-soft);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.vr h3{margin:0 0 8px;font-size:1.05rem}
+.vr p{margin:0;font-size:1rem;color:var(--muted)}
+.prose h2{margin:34px 0 12px;font-size:1.45rem}
+.prose h2:first-child{margin-top:0}
+
+/* menu klapt eerder in: met 9 items past de balk pas vanaf ca. 1040px op een rij */
+@media(max-width:1040px){
+  .nav-links{position:fixed;inset:64px 0 auto 0;background:var(--paars-d);flex-direction:column;align-items:stretch;padding:10px 16px 18px;display:none;border-bottom:1px solid rgba(255,255,255,.12)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 10px}
+  .menu-btn{display:block}
+}
+.tag{font-size:.8rem}
